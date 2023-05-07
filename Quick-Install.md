@@ -1,3 +1,6 @@
+![FrostyBot](https://camo.githubusercontent.com/a6c0dcabde12bfba318ad9338d9449bd0c986f38824a314ba6e0ba6eae811ceb/68747470733a2f2f692e696d6775722e636f6d2f6572777356465a2e706e67)
+
+*For full wiki, please see the CryptoMF [repo](https://github.com/CryptoMF/frostybot-js/wiki).*
 ### Install Frostybot via the Install Script
 ```
 wget --no-check-certificate https://github.com/oh92/frostybot-js/raw/stable/scripts/install
